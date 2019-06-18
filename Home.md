@@ -10,3 +10,4 @@
 ## Version 1.1 ##  
 * Ajout de la commande /fortnite 
 * Ajout du changelog des versions avec la commande /version
+* Suppression des liens restés apparents
