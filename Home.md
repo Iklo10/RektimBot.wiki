@@ -1,10 +1,12 @@
-Bienvenue sur le changelog / wiki du RektimBot !
+# Bienvenue sur le changelog du RektimBot ! # 
 
-# Version 1.0 # 
-* Changement de nom , remise à 0 des compteurs des versions
+# Version 1 #  
+## Version 1.0 ## 
+* Changement de nom, remise à 0 des compteurs des versions
 * Refonte des couleurs de Bot 
 * Nouvelle image de Bot 
 * Ajouts du lien pour le site
 
-# Version 1.1 # 
-* Ajout de la commande /fortnite et du changelog des versions avec la commande /version
+## Version 1.1 ##  
+* Ajout de la commande /fortnite 
+* Ajout du changelog des versions avec la commande /version
