@@ -11,3 +11,6 @@
 * Ajout de la commande /fortnite 
 * Ajout du changelog des versions avec la commande /version
 * Suppression des liens restés apparents
+
+# Version 2 #
+## Version 2.0 ## 
