@@ -15,7 +15,7 @@
 # Version 2 #
 ## Version 2.0 ## 
 *Une refonte totale s'est faite ! Le bot est donc plus beau, plus fort, plus rapide, plus performant ! 
-*ET SURTOUT... Plus facile à lui ajouter des conneries et des fonctionnalités bien sympa ! 
+*ET SURTOUT... Plus facile de lui ajouter des conneries et des fonctionnalités bien sympa ! 
 *_(les commandes restent les mêmes sauf pour /ping qui a été supprimée)_
 
 ## Version 2.1 (en cours de développement) 
