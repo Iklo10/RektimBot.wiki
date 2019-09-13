@@ -17,3 +17,7 @@
 *Une refonte totale c'est faite ! Le bot est donc plus beau, plus fort, plus rapide, plus performant ! 
 *ET SURTOUT... Plus facile à lui ajouter des conneries et des fonctionnalités bien sympa ! 
 *_(les commandes restent les mêmes sauf pour /ping qui a été supprimer)_
+
+## Version 2.0 ## (en cours de développement) 
+*menu : un menu nouveau à tout moment ! (amélioration de la version du serveur UTS avec encore plus de random)
+*man : générateur de super héro
