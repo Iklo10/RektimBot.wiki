@@ -19,5 +19,5 @@
 *_(les commandes restent les mêmes sauf pour /ping qui a été supprimée)_
 
 ## Version 2.1 (en cours de développement) 
-*menu : un menu nouveau à tout moment ! (amélioration de la version du serveur UTS avec encore plus de random)
-*man : générateur de super héro
+*/menu : un menu nouveau à tout moment ! (reprise de la commande menu de UTS)
+*/man : générateur de super héro
